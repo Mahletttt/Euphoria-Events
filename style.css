@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+    --background-color: #101225;
+    --text-color: #E8EAF6;
+    --primary-color: #A78BFA;
+    --secondary-color: #22D3EE;
+}
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+h1 {
+    color: var(--primary-color);
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: var(--secondary-color);
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.8rem;
+}
+
+p {
+    line-height: 1.6;
+}
+
+section {
+    margin-bottom: 30px;
+}
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--background-color);
+}
+nav a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+nav a:hover,
+nav a:focus {
+    background-color: var(--primary-color);
+    color: white;
+    transition: 0.3s ease;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+figure img {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
