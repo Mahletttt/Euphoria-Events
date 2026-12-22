@@ -7,14 +7,13 @@
     <meta name="description" content="Discover concerts, technology conferences, business workshops, and cultural events with Euphoria Events.">
 
     <title>Euphoria Events | Explore Events</title>
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header>
         <h1>Explore Events</h1>
-
         <p>Discover exciting events and experiences worth being part of.</p>
 
         <nav>
@@ -56,72 +55,59 @@
             </ul>
         </section>
 
-        <section>
+        <section class="featured-events">
             <h2>Featured Events</h2>
 
             <article>
+                <span class="event-category">MUSIC & ENTERTAINMENT</span>
                 <h3>Live Music Festival</h3>
 
                 <figure>
                     <img src="images/music-event.jpg"
                          alt="Musicians performing on stage at a live music festival"
                          width="400">
-
-                    <figcaption>
-                        Experience the energy of live music and entertainment.
-                    </figcaption>
+                    <figcaption>Feel the energy. Experience the music.</figcaption>
                 </figure>
 
                 <p>
-                    Enjoy an unforgettable music experience featuring
-                    live performances, talented artists, and an atmosphere
-                    filled with entertainment. Connect with fellow music
-                    lovers and enjoy a celebration of sound and creativity.
+                    Enjoy live performances, talented artists, and an
+                    unforgettable atmosphere.
                 </p>
             </article>
 
             <article>
+                <span class="event-category">TECHNOLOGY</span>
                 <h3>Technology and Innovation Conference</h3>
 
                 <figure>
                     <img src="images/technology-event.jpg"
                          alt="Attendees participating in a technology conference"
                          width="400">
-
-                    <figcaption>
-                        Explore ideas shaping the future of technology.
-                    </figcaption>
+                    <figcaption>Discover ideas shaping tomorrow.</figcaption>
                 </figure>
 
                 <p>
-                    Discover emerging technologies, exchange ideas,
-                    and connect with people passionate about innovation.
-                    This conference offers an opportunity to explore
-                    developments in the digital world and gain new perspectives.
+                    Explore emerging technologies and connect with people
+                    passionate about innovation.
                 </p>
             </article>
 
             <article>
+                <span class="event-category">BUSINESS</span>
                 <h3>Business and Entrepreneurship Workshop</h3>
 
                 <figure>
                     <img src="images/business-event.jpg"
                          alt="Participants taking part in a business workshop"
                          width="400">
-
-                    <figcaption>
-                        Connect with entrepreneurs and develop new ideas.
-                    </figcaption>
+                    <figcaption>Turn ideas into opportunities.</figcaption>
                 </figure>
 
                 <p>
-                    Explore business opportunities, develop practical skills,
-                    and learn more about entrepreneurship. Connect with
-                    aspiring business owners, exchange ideas, and gain
-                    insights that can support your professional growth.
+                    Develop practical skills, exchange ideas, and explore
+                    business opportunities.
                 </p>
             </article>
-
         </section>
 
         <section>
@@ -132,8 +118,7 @@
                 experiences featured on Euphoria Events.
             </p>
 
-            <table border="1">
-
+            <table>
                 <thead>
                     <tr>
                         <th>Event Name</th>
@@ -165,12 +150,10 @@
                         <td>Addis Ababa</td>
                     </tr>
                 </tbody>
-
             </table>
-
         </section>
 
-        <section>
+        <section class="location-section">
             <h2>Explore Our Location</h2>
 
             <p>
@@ -178,43 +161,50 @@
                 where exciting experiences and unforgettable moments await.
             </p>
 
-            <iframe
-                src="https://www.google.com/maps?q=Addis+Ababa,+Ethiopia&output=embed"
-                width="600"
-                height="400"
-                title="Map showing Addis Ababa, Ethiopia">
-            </iframe>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps?q=Addis+Ababa,+Ethiopia&output=embed"
+                    title="Map showing Addis Ababa, Ethiopia"
+                    loading="lazy">
+                </iframe>
+            </div>
 
+            <p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Addis+Ababa+Ethiopia"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Open Map in Google Maps
+                </a>
+            </p>
         </section>
 
-        <section>
+        <section class="media-section">
             <h2>Watch Our Event Highlights</h2>
 
             <p>
-                Enjoy some highlights that capture the excitement
-                and energy of live events.
+                Enjoy highlights that capture the excitement and energy
+                of live events.
             </p>
 
-            <video width="560" controls>
-                <source src="media/event-promo.mp4" type="video/mp4">
-                Your browser does not support the video element.
-            </video>
-
+            <div class="video-container">
+                <video controls>
+                    <source src="media/event-promo.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+            </div>
         </section>
 
-        <section>
+        <section class="audio-section">
             <h2>Enjoy the Event Atmosphere</h2>
 
             <p>
-                Listen to music that brings the spirit of celebration
-                to life.
+                Enjoy music that captures the spirit of celebration.
             </p>
 
             <audio controls>
                 <source src="media/event-music.mp3" type="audio/mpeg">
                 Your browser does not support the audio element.
             </audio>
-
         </section>
 
         <section>
@@ -227,7 +217,6 @@
             </p>
 
             <a href="register.html">Register for an Event</a>
-
         </section>
 
     </main>
