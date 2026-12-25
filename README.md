@@ -18,13 +18,15 @@ The website allows visitors to explore different event categories, discover feat
 
 ## Website Pages
 
-1. **Home (`index.html`)** – Introduces Euphoria Events, showcases featured content, and welcomes visitors.
+1. **Home (`index.html`)** – Introduces Euphoria Events, showcases event categories, and welcomes visitors.
 2. **Events (`events.html`)** – Displays event categories, featured events, event information, and multimedia content.
 3. **Register (`register.html`)** – Allows visitors to submit their details and express interest in attending events.
 
 ## Technologies Used
 
 - HTML5
+- CSS3
+- Google Fonts
 - Visual Studio Code
 - Git and GitHub
 
@@ -36,8 +38,10 @@ Euphoria-Events/
 ├── index.html
 ├── events.html
 ├── register.html
+├── style.css
 │
 ├── images/
+│   ├── euphoria-hero.png
 │   ├── concert.jpg
 │   ├── music-event.jpg
 │   ├── technology-event.jpg
